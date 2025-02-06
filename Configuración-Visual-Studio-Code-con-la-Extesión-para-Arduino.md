@@ -1,4 +1,4 @@
-# Configuración de Arduino CLI en Visual Studio Code
+# Configuración Visual Studio Code con la Extesión para Arduino
 
 ## Introducción
 
