@@ -1,4 +1,4 @@
-## 📌 Recursos y Enlaces Útiles 🔗
+## Recursos y Enlaces Útiles
 
 🔹 [**Sitio Oficial de Arduino**](https://www.arduino.cc)  
 🔹 [**Descarga del IDE de Arduino**](https://www.arduino.cc/en/software)  
