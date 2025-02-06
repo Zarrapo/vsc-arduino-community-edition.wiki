@@ -21,5 +21,3 @@ Este wiki es un recurso en constante evolución. Si encuentras información falt
 ---
 
 📄 **Licencia:** Este contenido está disponible bajo la licencia **MIT**, lo que significa que puedes compartirlo y mejorarlo libremente.
-
-🔗 **Volver al inicio:** [[Inicio de la Wiki](https://chatgpt.com/c/67a50b24-5658-8000-98dd-a32e6cf42e6e#)](#)
