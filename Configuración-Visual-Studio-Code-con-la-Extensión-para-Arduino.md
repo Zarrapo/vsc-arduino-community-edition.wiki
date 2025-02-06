@@ -1,4 +1,4 @@
-# Configuración Visual Studio Code con la Extesión para Arduino
+# Configuración Visual Studio Code con la Extensión para Arduino
 
 ## Introducción
 
@@ -53,11 +53,19 @@ arduino-cli  Version: 1.1.1 Commit: fa6eafcb Date: 2024-11-22T09:31:38Z
 
 ### 3.1 Instalar la extensión de Arduino
 
+<div style="margin-left: 50px; margin-top: 30px; margin-bottom: 20px;">
+  <img src="https://raw.githubusercontent.com/Zarrapo/vsc-arduino-community-edition/refs/heads/main/images/Extension.png" width="600">
+</div>
+
 1. Abre **Visual Studio Code**.
 2. Ve a **Extensiones** (`Ctrl+Shift+X`).
 3. Busca `Arduino` e instala **Arduino Community Edition**.
 
 ### 3.2 Configurar Arduino CLI en VS Code
+
+<div style="margin-left: 50px; margin-top: 30px; margin-bottom: 20px;">
+  <img src="https://raw.githubusercontent.com/Zarrapo/vsc-arduino-community-edition/refs/heads/main/images/ConfiguracionArduinoCLIenVSC.png" width="600">
+</div>
 
 1. Abre la configuración (`Ctrl+,`).
 2. Si deseas usar la versión integrada de Arduino CLI, **deja vacío** `Arduino: Path` y `Arduino: Command Path`.
@@ -126,6 +134,10 @@ Desde VS Code:
 - Escribe `Arduino: Verify` (`Ctrl+Alt+R`).
 
 > También podemos utilizar los botones de la interfaz de VSC.
+
+<div style="margin-left: 50px; margin-top: 30px; margin-bottom: 20px;">
+  <img src="https://raw.githubusercontent.com/Zarrapo/vsc-arduino-community-edition/refs/heads/main/images/BotonesArduino.png" width="600">
+</div>
 
 ### 5.3 Subir el sketch
 
